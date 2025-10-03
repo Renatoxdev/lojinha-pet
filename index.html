@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Se estiver usando Tailwind CLI, mantenha o watcher rodando e garanta este caminho -->
+  <link href="./src/output.css" rel="stylesheet" />
+  <title>Pet&Style — Produtos estilosos para pets</title>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-800">
+  <!-- Header / Navbar -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-purple-600 text-white">
+            <!-- ícone patinha -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5">
+              <path d="M7.5 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm7.75-1.5a2.75 2.75 0 1 1-5.5 0 2.75 2.75 0 0 1 5.5 0ZM21.5 8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0ZM6.25 15.25c0-2.623 2.821-4.25 5.75-4.25s5.75 1.627 5.75 4.25c0 2.219-1.495 3.75-3.75 3.75h-4c-2.255 0-3.75-1.531-3.75-3.75Z"/>
+            </svg>
+          </span>
+          <span class="font-extrabold text-lg tracking-tight">Pet&Style</span>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="#produtos" class="text-gray-700 hover:text-purple-700">Produtos</a>
+          <a href="#depoimentos" class="text-gray-700 hover:text-purple-700">Depoimentos</a>
+          <a href="#contato" class="text-gray-700 hover:text-purple-700">Contato</a>
+          <a href="#produtos" class="inline-flex items-center rounded-full bg-purple-600 px-4 py-2 text-white hover:bg-purple-700">Ver ofertas</a>
+        </nav>
+
+        <!-- Mobile button -->
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center rounded-md p-2 text-gray-700 hover:bg-gray-100" aria-label="Abrir menu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6 w-6"><path d="M3 6h18v2H3V6Zm0 5h18v2H3v-2Zm0 5h18v2H3v-2Z"/></svg>
+        </button>
+      </div>
+
+      <!-- Mobile nav -->
+      <nav id="mobileNav" class="hidden md:hidden border-t border-gray-200 pb-4">
+        <ul class="flex flex-col gap-2 pt-3 text-sm">
+          <li><a href="#produtos" class="block px-2 py-2 rounded hover:bg-gray-100">Produtos</a></li>
+          <li><a href="#depoimentos" class="block px-2 py-2 rounded hover:bg-gray-100">Depoimentos</a></li>
+          <li><a href="#contato" class="block px-2 py-2 rounded hover:bg-gray-100">Contato</a></li>
+          <li><a href="#produtos" class="block px-2 py-2 rounded-full text-center bg-purple-600 text-white hover:bg-purple-700">Ver ofertas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-8 items-center py-12 sm:py-16 lg:py-20">
+          <div>
+            <span class="inline-flex items-center gap-2 rounded-full bg-purple-50 px-3 py-1 text-xs font-semibold text-purple-700">
+              Nova coleção de outono 🍂
+            </span>
+            <h1 class="mt-4 text-4xl sm:text-5xl font-extrabold tracking-tight text-gray-900">
+              Estilo que combina com o seu pet.
+            </h1>
+            <p class="mt-4 text-lg text-gray-600 max-w-prose">
+              Camas confortáveis, brinquedos criativos e acessórios cheios de personalidade. A Pet&Style é a loja para quem ama ver o pet com estilo.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="#produtos" class="inline-flex items-center rounded-full bg-purple-600 px-5 py-3 text-white font-medium hover:bg-purple-700">Ver produtos</a>
+              <a href="#contato" class="inline-flex items-center rounded-full px-5 py-3 font-medium text-purple-700 ring-1 ring-purple-200 hover:bg-purple-50">Falar com a loja</a>
+            </div>
+          </div>
+          <div class="order-first lg:order-none">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP8JecLuqLXpzDx_JGKrUDmKsIXRqWodmj-g&s" alt="Cachorro com acessórios estilosos" class="w-full max-w-2xl mx-auto rounded-2xl shadow-xl" />
+          </div>
+        </div>
+      </div>
+      <div class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-gray-50"></div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="py-14 sm:py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-4">
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Produtos em destaque</h2>
+          <a href="#" class="hidden sm:inline-flex text-sm font-semibold text-purple-700 hover:text-purple-800">Ver todos →</a>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <article class="bg-white rounded-xl shadow-sm ring-1 ring-gray-100 overflow-hidden hover:shadow-md transition">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScHWNoPnPL9q3QiAoCqq7xvlm0J9ax81WoJg&s" alt="Caminha para pets" class="h-44 w-full object-cover" />
+            <div class="p-4">
+              <h3 class="font-semibold">Caminha Plush Cozy</h3>
+              <p class="mt-1 text-sm text-gray-600">Ultra macia, lavável e antialérgica.</p>
+              <div class="mt-3 flex items-center justify-between">
+                <span class="font-bold">R$ 189,90</span>
+                <button class="rounded-full bg-purple-600 px-3 py-1.5 text-sm text-white hover:bg-purple-700">Adicionar</button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 2 -->
+          <article class="bg-white rounded-xl shadow-sm ring-1 ring-gray-100 overflow-hidden hover:shadow-md transition">
+            <img src="https://m.media-amazon.com/images/I/51xzP5du+BL._UF1000,1000_QL80_.jpg" alt="Brinquedo mordedor" class="h-44 w-full object-cover" />
+            <div class="p-4">
+              <h3 class="font-semibold">Brinquedo Mordedor Pop</h3>
+              <p class="mt-1 text-sm text-gray-600">Resistente e divertido para mastigar.</p>
+              <div class="mt-3 flex items-center justify-between">
+                <span class="font-bold">R$ 49,90</span>
+                <button class="rounded-full bg-purple-600 px-3 py-1.5 text-sm text-white hover:bg-purple-700">Adicionar</button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 3 -->
+          <article class="bg-white rounded-xl shadow-sm ring-1 ring-gray-100 overflow-hidden hover:shadow-md transition">
+            <img src="https://cdn.leroymerlin.com.br/products/coleira_resistente_para_cachorro_grande_forte_madog_comander_1570435856_f7c9_600x600.jpg" alt="Coleira estilosa" class="h-44 w-full object-cover" />
+            <div class="p-4">
+              <h3 class="font-semibold">Coleira Urban Style</h3>
+              <p class="mt-1 text-sm text-gray-600">Ajustável, leve e super estilosa.</p>
+              <div class="mt-3 flex items-center justify-between">
+                <span class="font-bold">R$ 64,90</span>
+                <button class="rounded-full bg-purple-600 px-3 py-1.5 text-sm text-white hover:bg-purple-700">Adicionar</button>
+              </div>
+            </div>
+          </article>
+          <!-- Card 4 -->
+          <article class="bg-white rounded-xl shadow-sm ring-1 ring-gray-100 overflow-hidden hover:shadow-md transition">
+            <img src="data:image/webp;base64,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" alt="Bebedouro portátil" class="h-44 w-full object-cover" />
+            <div class="p-4">
+              <h3 class="font-semibold">Bebedouro Portátil Go!</h3>
+              <p class="mt-1 text-sm text-gray-600">Ideal para passeios e viagens.</p>
+              <div class="mt-3 flex items-center justify-between">
+                <span class="font-bold">R$ 39,90</span>
+                <button class="rounded-full bg-purple-600 px-3 py-1.5 text-sm text-white hover:bg-purple-700">Adicionar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-14 sm:py-16 lg:py-20 bg-white border-y border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Quem ama, recomenda 💜</h2>
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <figure class="rounded-xl border border-gray-100 bg-gray-50 p-5">
+            <blockquote class="text-gray-700">“Chegou rapidinho e minha gata não sai mais da caminha!”</blockquote>
+            <figcaption class="mt-3 text-sm text-gray-500">— Carla, RJ</figcaption>
+          </figure>
+          <figure class="rounded-xl border border-gray-100 bg-gray-50 p-5">
+            <blockquote class="text-gray-700">“A coleira é top! Confortável e muito bonita.”</blockquote>
+            <figcaption class="mt-3 text-sm text-gray-500">— Diego, SP</figcaption>
+          </figure>
+          <figure class="rounded-xl border border-gray-100 bg-gray-50 p-5">
+            <blockquote class="text-gray-700">“Brinquedos resistentes — meu dog aprovou!”</blockquote>
+            <figcaption class="mt-3 text-sm text-gray-500">— Lúcia, MG</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-14 sm:py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-10">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Fale com a Pet&Style</h2>
+            <p class="mt-3 text-gray-600">Dúvidas sobre tamanhos, materiais ou entregas? Estamos por aqui.</p>
+            <ul class="mt-6 space-y-3 text-gray-700">
+              <li class="flex items-center gap-3"><span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-purple-100 text-purple-700">@</span> contato@petestyle.com</li>
+              <li class="flex items-center gap-3"><span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-purple-100 text-purple-700">📞</span> (11) 90000‑0000</li>
+            </ul>
+          </div>
+
+          <form class="bg-white rounded-2xl shadow-sm ring-1 ring-gray-100 p-6">
+            <div class="grid gap-4">
+              <label class="grid gap-1">
+                <span class="text-sm font-medium text-gray-700">Nome</span>
+                <input type="text" required class="rounded-lg border-gray-300 focus:border-purple-500 focus:ring-purple-500" placeholder="Seu nome" />
+              </label>
+              <label class="grid gap-1">
+                <span class="text-sm font-medium text-gray-700">E-mail</span>
+                <input type="email" required class="rounded-lg border-gray-300 focus:border-purple-500 focus:ring-purple-500" placeholder="voce@email.com" />
+              </label>
+              <label class="grid gap-1">
+                <span class="text-sm font-medium text-gray-700">Mensagem</span>
+                <textarea rows="4" class="rounded-lg border-gray-300 focus:border-purple-500 focus:ring-purple-500" placeholder="Como podemos ajudar?"></textarea>
+              </label>
+              <button type="submit" class="mt-2 inline-flex justify-center rounded-full bg-purple-600 px-5 py-3 font-medium text-white hover:bg-purple-700">Enviar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+      <p>© <span id="year"></span> Pet&Style. Todos os direitos reservados.</p>
+      <nav class="flex gap-4">
+        <a href="#produtos" class="hover:text-gray-900">Produtos</a>
+        <a href="#depoimentos" class="hover:text-gray-900">Depoimentos</a>
+        <a href="#contato" class="hover:text-gray-900">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn?.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+    // Ano dinâmico
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
